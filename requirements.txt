@@ -1,0 +1,11 @@
+tabpfn
+langgraph
+langchain-core
+langchain-google-genai
+langchain-ollama
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
